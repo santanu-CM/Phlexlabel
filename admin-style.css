@@ -1,0 +1,198 @@
+/* Reseller Verification Admin Styles */
+
+.rejection-modal-content, .id-photo-modal-content, .reseller-modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    max-width: 500px;
+    margin: 50px auto;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.id-photo-modal-content {
+    max-width: 95%;
+    width: 95%;
+    max-width: 1400px;
+}
+
+#id-photo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+}
+
+#id-pdf-preview {
+    min-height: 600px;
+}
+
+.reseller-modal-content {
+    max-width: 1000px;
+    width: 90%;
+}
+
+#rejection-modal, #id-photo-modal, #reseller-details-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.close-modal {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 10;
+    color: #333;
+}
+
+.close-modal:hover {
+    color: #000;
+}
+
+.view-id-photo, .view-reseller-details {
+    cursor: pointer;
+    text-decoration: none !important;
+}
+
+.view-id-photo:hover, .view-reseller-details:hover {
+    text-decoration: underline !important;
+}
+
+.reseller-details-section {
+    margin-bottom: 20px;
+}
+
+.reseller-details-section h3 {
+    margin-top: 0;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.reseller-info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.reseller-info-table td {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.reseller-info-table td:first-child {
+    font-weight: bold;
+    width: 150px;
+}
+
+.auction-list, .repost-list {
+    margin-top: 10px;
+}
+
+.auction-item, .repost-item {
+    padding: 10px;
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.auction-status {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.auction-status.active {
+    background: #d4edda;
+    color: #155724;
+}
+
+.auction-status.won {
+    background: #cce5ff;
+    color: #004085;
+}
+
+.auction-status.lost {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.auction-status.closed {
+    background: #e2e3e5;
+    color: #383d41;
+}
+
+.loading {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Search and Filter Styles */
+.reseller-verification-search {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.reseller-verification-search h2 {
+    margin-top: 0;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.search-form-row {
+    display: flex;
+    gap: 15px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.search-form-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.search-form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.search-form-group input,
+.search-form-group select {
+    width: 100%;
+    padding: 5px;
+}
+
+.search-form-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.pagination-wrapper {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tablenav-pages {
+    margin: 0;
+}
+
